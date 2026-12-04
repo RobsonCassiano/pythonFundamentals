@@ -8,9 +8,9 @@ if senha == "batata":
 else:
     st.write("Acesso negado. Senha incorreta.")
 nome = st.text_input("Digite seu nome: ")
-peso = st.number_input("Digite seu peso em kg: ", min_value=0.0, step=0.1)
-altura = st.number_input("Digite sua altura em metros: ", min_value=0.0, step=0.01)
-imc = peso / (altura * altura)
+peso = st.number_input("Digite seu peso em kg: ", )
+altura = st.number_input("Digite sua altura em metros: ", )
+imc = peso / (altura*altura)
 st.write(f"Seu IMC é: {imc:.2f}")
 if imc < 18.5:
     st.write("Você está abaixo do peso.")
